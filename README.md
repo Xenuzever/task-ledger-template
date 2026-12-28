@@ -24,9 +24,15 @@ An AI agent runs a periodic patrol to advance tasks, while the human focuses on 
 | License | MIT |
 | Status | Template v0.1 — in active use by the author, being refined in the open |
 
-## Architecture
+## Architecture (C4 model)
 
-![Architecture](docs/images/overall.png)
+### Level 1 — System Context
+
+![C4 System Context](docs/images/c4-context.png)
+
+### Level 2 — Containers
+
+![C4 Containers](docs/images/c4-container.png)
 
 ## Why
 

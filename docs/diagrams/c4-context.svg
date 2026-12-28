@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 820" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <text x="680" y="48" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">System Context diagram</text>
+  <text x="680" y="80" text-anchor="middle" font-size="20" fill="#666">AI-Driven Task Management</text>
+
+  <!-- Person -->
+  <g>
+    <rect x="40" y="300" width="280" height="200" rx="14" fill="#08427B"/>
+    <circle cx="180" cy="352" r="24" fill="#ffffff"/>
+    <path d="M 138 404 a42 34 0 0 1 84 0 z" fill="#ffffff"/>
+    <text x="180" y="452" text-anchor="middle" font-size="25" font-weight="bold" fill="#ffffff">Decision Maker</text>
+    <text x="180" y="480" text-anchor="middle" font-size="18" fill="#cfdeee">[Person]</text>
+  </g>
+
+  <!-- System -->
+  <rect x="580" y="280" width="360" height="240" rx="10" fill="#1168BD"/>
+  <text x="760" y="338" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">AI-Driven Task</text>
+  <text x="760" y="368" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">Management System</text>
+  <text x="760" y="400" text-anchor="middle" font-size="18" fill="#cfdeee">[Software System]</text>
+  <text x="760" y="438" text-anchor="middle" font-size="19" fill="#ffffff">A patrol-checked ledger and one</text>
+  <text x="760" y="464" text-anchor="middle" font-size="19" fill="#ffffff">project per initiative, so no task</text>
+  <text x="760" y="490" text-anchor="middle" font-size="19" fill="#ffffff">ever falls through the cracks.</text>
+
+  <!-- GitHub -->
+  <rect x="1060" y="300" width="280" height="200" rx="10" fill="#999999"/>
+  <text x="1200" y="368" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">GitHub</text>
+  <text x="1200" y="398" text-anchor="middle" font-size="18" fill="#e8e8e8">[Software System]</text>
+  <text x="1200" y="436" text-anchor="middle" font-size="19" fill="#ffffff">Hosts the ledger repository</text>
+  <text x="1200" y="462" text-anchor="middle" font-size="19" fill="#ffffff">and the initiative projects.</text>
+
+  <!-- Peer agent -->
+  <rect x="550" y="620" width="420" height="150" rx="10" fill="#999999"/>
+  <text x="760" y="672" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">Peer's AI Agent</text>
+  <text x="760" y="700" text-anchor="middle" font-size="18" fill="#e8e8e8">[Software System]</text>
+  <text x="760" y="732" text-anchor="middle" font-size="19" fill="#ffffff">Another person's agent</text>
+  <text x="760" y="756" text-anchor="middle" font-size="19" fill="#ffffff">(e.g. via Muse Network).</text>
+
+  <!-- Person -> System -->
+  <line x1="320" y1="375" x2="572" y2="375" stroke="#444" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="446" y="345" text-anchor="middle" font-size="18" fill="#333">Decides and approves only</text>
+  <!-- System -> Person -->
+  <line x1="580" y1="445" x2="328" y2="445" stroke="#444" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="446" y="478" text-anchor="middle" font-size="18" fill="#333">Raises decisions</text>
+  <text x="446" y="500" text-anchor="middle" font-size="18" fill="#333">(Yes/No + recommendation)</text>
+
+  <!-- System -> GitHub -->
+  <line x1="940" y1="400" x2="1052" y2="400" stroke="#444" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="996" y="240" text-anchor="middle" font-size="18" fill="#333">Reads / writes</text>
+  <text x="996" y="262" text-anchor="middle" font-size="18" fill="#333">ledger &amp; projects</text>
+
+  <!-- System -> Peer -->
+  <line x1="760" y1="520" x2="760" y2="612" stroke="#444" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="778" y="572" font-size="18" fill="#333">Coordinates within sharing rules</text>
+</svg>

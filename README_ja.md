@@ -26,9 +26,15 @@ AI エージェントが定期巡回でタスクを前進させ、人間は判�
 | ライセンス | MIT |
 | 状態 | テンプレート v0.1 — 作者が実運用しながら公開で改善中 |
 
-## アーキテクチャ
+## アーキテクチャ（C4 モデル、図は英語）
 
-![アーキテクチャ](docs/images/overall.png)
+### Level 1 — System Context
+
+![C4 System Context](docs/images/c4-context.png)
+
+### Level 2 — Containers
+
+![C4 Containers](docs/images/c4-container.png)
 
 ## なぜこの方式か
 

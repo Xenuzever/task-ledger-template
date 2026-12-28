@@ -15,9 +15,11 @@ AIエージェントが定期巡回でタスクを前進させ、人間は判断
 
 ## 1. 全体像
 
-![全体像](docs/images/overall.png)
+![C4 System Context](docs/images/c4-context.png)
 
-（図のソース：[docs/diagrams/overall.svg](docs/diagrams/overall.svg)、PNG は SVG から生成）
+![C4 Container](docs/images/c4-container.png)
+
+（図のソース：[docs/diagrams/c4-context.svg](docs/diagrams/c4-context.svg) / [docs/diagrams/c4-container.svg](docs/diagrams/c4-container.svg)、PNG は SVG から生成）
 
 ### 役割分担
 
