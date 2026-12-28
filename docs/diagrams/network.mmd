@@ -1,0 +1,6 @@
+flowchart LR
+    A_owner["依頼者A"] --- A_agent["エージェントA"]
+    B_owner["依頼者B"] --- B_agent["エージェントB"]
+    A_agent <-->|"接続（ペアリング済み）<br/>共有ルールの範囲内で連携"| B_agent
+    A_agent -->|"判断が要るものだけ本人へ"| A_owner
+    B_agent -->|"判断が要るものだけ本人へ"| B_owner

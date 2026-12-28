@@ -14,6 +14,20 @@ A public template for AI-driven task management.
 
 An AI agent runs a periodic patrol to advance tasks, while the human focuses on decisions and approvals. The orchestrator agent (e.g. Muse) manages the ledger, and worker agents (Claude Code, Codex, and others) are dispatched in parallel through an agent-agnostic instruction format.
 
+## Quick facts — can I use this?
+
+| | |
+|---|---|
+| What it is | A method + template for running tasks with an AI agent: a patrol-checked ledger on GitHub, one project per initiative, evidence-based completion |
+| Requirements | A GitHub account, the `gh` CLI (with the `project` scope), and one AI agent to act as orchestrator (e.g. Muse). Worker agents (Claude Code, Codex, …) are optional |
+| Cost | Free. Built on GitHub's free tier and free, offline tooling only |
+| License | MIT |
+| Status | Template v0.1 — in active use by the author, being refined in the open |
+
+## Architecture
+
+![Architecture](docs/images/overall.png)
+
 ## Why
 
 - **Nothing falls through the cracks.** Every task lives in the ledger and is swept by the patrol — nothing exists only in a chat thread.

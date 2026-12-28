@@ -1,0 +1,5 @@
+flowchart LR
+    Issue["タスク = リポジトリの Issue"] --> Board["プロジェクト（看板）"]
+    Board --> Work["作業（ブランチ／PR）"]
+    Work --> Evidence["証拠：コミット・テスト・本番確認"]
+    Evidence --> Done["完了（Issue クローズ）"]
