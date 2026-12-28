@@ -17,7 +17,7 @@ AIエージェントが定期巡回でタスクを前進させ、人間は判断
 
 ![全体像](docs/images/overall.png)
 
-（図のソース：[docs/diagrams/overall.mmd](docs/diagrams/overall.mmd)、再生成は `scripts/render_diagrams.sh`）
+（図のソース：[docs/diagrams/overall.svg](docs/diagrams/overall.svg)、PNG は SVG から生成）
 
 ### 役割分担
 
