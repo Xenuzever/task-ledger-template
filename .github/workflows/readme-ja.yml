@@ -1,0 +1,35 @@
+name: Generate README_ja.md
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/translate_readme.py
+      - .github/workflows/readme-ja.yml
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Translate README.md into Japanese
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/translate_readme.py
+
+      - name: Commit README_ja.md if changed
+        run: |
+          if [ -n "$(git status --porcelain README_ja.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README_ja.md
+            git commit -m "docs: auto-generate README_ja.md from README.md"
+            git push
+          else
+            echo "README_ja.md unchanged."
+          fi

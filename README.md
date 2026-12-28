@@ -8,31 +8,31 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 ![Last Commit](https://img.shields.io/github/last-commit/Xenuzever/task-ledger-template)
 
-AI 駆動タスク進行のための公開テンプレート。
+[日本語版はこちら](README_ja.md) — auto-generated from this README on every push.
 
-AI エージェントが定期巡回でタスクを前進させ、人間は判断と確認に集中する。
-司令塔エージェント（例：Muse）が一覧を管理し、作業エージェント（Claude Code / Codex など）はエージェント非依存の指示書形式で並列にディスパッチできる。
+A public template for AI-driven task management.
 
-## 構成
+An AI agent runs a periodic patrol to advance tasks, while the human focuses on decisions and approvals. The orchestrator agent (e.g. Muse) manages the ledger, and worker agents (Claude Code, Codex, and others) are dispatched in parallel through an agent-agnostic instruction format.
 
-| ファイル | 内容 |
+## Contents
+
+| File | Description |
 |---|---|
-| `DESIGN.md` | 方式の全体像（図解の文章版）：全体像、役割分担、リポジトリ有無のパターン、状態遷移、運用ルール、置き場所の決め方 |
-| `templates/task-ledger.md` | タスク一覧のテンプレート（種別・周期・状態・次の一手・詳細リンク） |
-| `skill/SKILL.md` | この構成を GitHub 上に構築するスキル（手順、ディスパッチ形式、アダプタ、並列の決め） |
+| `DESIGN.md` | The full design: overview, role split, patterns with and without a code repository, state transitions, operating rules, placement rules, and collaboration with other people's agents (Muse Network) |
+| `templates/task-ledger.md` | The task ledger template (type, cadence, parallel group, status, next step, detail link) |
+| `skill/SKILL.md` | A skill that builds this structure on GitHub (steps, dispatch format, adapters, parallelism rules) |
+| `AGENTS.md` | Entry point and working rules for any agent operating in this repository |
 | `LICENSE` | MIT License |
 
-`DESIGN.md` には、他者のエージェントとの連携（Muse Network：接続ごとの共有ルール、エージェント同士の受け渡し、定期チェックイン）の章も含む。
+## How to use
 
-## 使い方
+1. Read `DESIGN.md` to understand the method.
+2. Give `skill/SKILL.md` to your agent and have it build the structure under your account / organization.
+3. Operate by having the patrol read the ledger repository and reflect progress into per-initiative projects.
 
-1. `DESIGN.md` を読み、方式を理解する。
-2. `skill/SKILL.md` をエージェントに読ませ、自分のアカウント／組織に構成を構築させる。
-3. 運用は「一覧リポジトリを巡回が読み、物事ごとのプロジェクトに進捗を反映する」形で行う。
+## Principles
 
-## 原則
-
-- 一覧＝「何を確認するか」、プロジェクト＝「どこまで進んだか」。同じ事実を二か所に書かない。
-- 状態は 未着手／進行中／確認待ち／完了 の4つだけ。
-- 完了は自己申告ではなく証拠（コミット、テスト結果、本番確認）で判定する。
-- 取り返しのつかない操作は、人間の確認なしに行わない。
+- The ledger holds *what to check*; each project holds *how far it has come*. Never write the same fact in two places.
+- Statuses are only four: Not started / In progress / Awaiting review / Done.
+- Completion is judged by evidence (commits, test results, production checks), not by self-report.
+- Irreversible actions are never taken without the human's confirmation.
