@@ -14,6 +14,16 @@ A public template for AI-driven task management.
 
 An AI agent runs a periodic patrol to advance tasks, while the human focuses on decisions and approvals. The orchestrator agent (e.g. Muse) manages the ledger, and worker agents (Claude Code, Codex, and others) are dispatched in parallel through an agent-agnostic instruction format.
 
+## Why
+
+- **Nothing falls through the cracks.** Every task lives in the ledger and is swept by the patrol — nothing exists only in a chat thread.
+- **You stop asking "what's the status?"** One entrance shows every initiative and where it stands.
+- **Humans only decide.** The agent advances everything else and raises only decisions, in a Yes/No format with a recommendation.
+- **No double bookkeeping.** Each fact lives in exactly one place: the ledger says what to check, each project says how far it has come.
+- **Done means verified.** Completion is judged by evidence (commits, tests, production checks), never by self-report.
+- **It survives a change of agent.** The structure lives in GitHub, not in one agent's memory, so another agent — or a person — can take over.
+- **It runs on free tiers.** GitHub plus free, offline tooling; no new paid services.
+
 ## Contents
 
 | File | Description |
