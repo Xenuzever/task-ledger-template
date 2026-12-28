@@ -1,5 +1,13 @@
 # task-ledger-template
 
+![Method: AI-Driven](https://img.shields.io/badge/Method-AI--Driven-blue)
+![Platform: GitHub Projects](https://img.shields.io/badge/Platform-GitHub%20Projects-24292f)
+![Patrol: 30 min](https://img.shields.io/badge/Patrol-30%20min-green)
+![Dispatch: Agent-Agnostic](https://img.shields.io/badge/Dispatch-Agent--Agnostic-orange)
+![Network: Muse Network](https://img.shields.io/badge/Network-Muse%20Network-purple)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
+![Last Commit](https://img.shields.io/github/last-commit/Xenuzever/task-ledger-template)
+
 AI 駆動タスク進行のための公開テンプレート。
 
 AI エージェントが定期巡回でタスクを前進させ、人間は判断と確認に集中する。
@@ -12,6 +20,9 @@ AI エージェントが定期巡回でタスクを前進させ、人間は判�
 | `DESIGN.md` | 方式の全体像（図解の文章版）：全体像、役割分担、リポジトリ有無のパターン、状態遷移、運用ルール、置き場所の決め方 |
 | `templates/task-ledger.md` | タスク一覧のテンプレート（種別・周期・状態・次の一手・詳細リンク） |
 | `skill/SKILL.md` | この構成を GitHub 上に構築するスキル（手順、ディスパッチ形式、アダプタ、並列の決め） |
+| `LICENSE` | MIT License |
+
+`DESIGN.md` には、他者のエージェントとの連携（Muse Network：接続ごとの共有ルール、エージェント同士の受け渡し、定期チェックイン）の章も含む。
 
 ## 使い方
 
