@@ -7,6 +7,7 @@ on:
       - README.md
       - scripts/translate_readme.py
       - .github/workflows/readme-ja.yml
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,9 +18,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Argos Translate (free, offline)
+        run: |
+          pip install argostranslate
+          python3 - <<'EOF'
+          import argostranslate.package
+          argostranslate.package.update_package_index()
+          pkg = [p for p in argostranslate.package.get_available_packages()
+                 if p.from_code == "en" and p.to_code == "ja"][0]
+          argostranslate.package.install_from_path(pkg.download())
+          EOF
+
       - name: Translate README.md into Japanese
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/translate_readme.py
 
       - name: Commit README_ja.md if changed

@@ -1,3 +1,5 @@
+[日本語](README_ja.md)
+
 # task-ledger-template
 
 ![Method: AI-Driven](https://img.shields.io/badge/Method-AI--Driven-blue)
@@ -7,8 +9,6 @@
 ![Network: Muse Network](https://img.shields.io/badge/Network-Muse%20Network-purple)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 ![Last Commit](https://img.shields.io/github/last-commit/Xenuzever/task-ledger-template)
-
-[日本語版はこちら](README_ja.md) — auto-generated from this README on every push.
 
 A public template for AI-driven task management.
 

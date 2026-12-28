@@ -1,5 +1,7 @@
 <!-- This file is auto-generated from README.md. Do not edit directly. -->
 
+[English](README.md)
+
 # task-ledger-template
 
 ![Method: AI-Driven](https://img.shields.io/badge/Method-AI--Driven-blue)
